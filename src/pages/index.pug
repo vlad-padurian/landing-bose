@@ -1,0 +1,30 @@
+extends ../layouts/main
+
+block title
+  title Keepsake | Digital &amp; Branding Agency
+
+block fonts
+  include ../includes/fonts
+
+block prepend meta
+  meta(name='theme-color', content='#ffffff')
+
+block append meta
+  meta(
+    name='description',
+    content='Keepsake - digital and branding agency specializing in web design, motion video, print and identity.'
+  )
+  meta(property='og:title', content='Keepsake | Digital & Branding Agency')
+  meta(property='og:type', content='website')
+
+block data
+  include ../data/data
+
+block header
+  include ../components/header
+
+block content
+  include ../components/content
+
+block footer
+  include ../components/footer
