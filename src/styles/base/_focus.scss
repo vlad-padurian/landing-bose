@@ -1,0 +1,7 @@
+@use '../abstracts' as *;
+
+@layer base {
+  :focus-visible {
+    @include focus-ring;
+  }
+}

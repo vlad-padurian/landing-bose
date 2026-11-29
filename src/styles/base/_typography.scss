@@ -1,8 +1,10 @@
-body {
-  background-color: var(--color-white);
-  font-family: var(--font-inter);
-  font-size: var(--fs-body);
-  font-weight: var(--fw-regular);
-  line-height: var(--lh-body);
-  color: var(--color-text);
+@layer base {
+  body {
+    background-color: var(--color-white);
+    font-family: var(--font-inter);
+    font-size: var(--fs-body);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body);
+    color: var(--color-text);
+  }
 }

@@ -1,5 +1,5 @@
 @use 'sass:map';
-@use '../utils' as *;
+@use '../abstracts' as *;
 
 // Токени, що змінюються разом з шириною макета (320 / 744 / 1260)
 @mixin responsive-tokens($key) {
@@ -11,28 +11,30 @@
   --fs-heading: #{rem(map.get($heading-sizes, $key))};
 }
 
-:root {
-  @each $name, $value in $colors {
-    --color-#{$name}: #{$value};
-  }
+@layer base {
+  :root {
+    @each $name, $value in $colors {
+      --color-#{$name}: #{$value};
+    }
 
-  @each $name, $value in $font-weights {
-    --fw-#{$name}: #{$value};
-  }
+    @each $name, $value in $font-weights {
+      --fw-#{$name}: #{$value};
+    }
 
-  --font-inter: #{$font-inter};
-  --layout-max-width: #{$layout-max-width};
-  --fs-body: #{rem(16)};
-  --lh-body: 1.6875;
-  --ls-heading: -1.5px;
+    --font-inter: #{$font-inter};
+    --layout-max-width: #{$layout-max-width};
+    --fs-body: #{rem(16)};
+    --lh-body: 1.6875;
+    --ls-heading: -1.5px;
 
-  @include responsive-tokens('base');
+    @include responsive-tokens('base');
 
-  @include mq(md) {
-    @include responsive-tokens('md');
-  }
+    @include mq(md) {
+      @include responsive-tokens('md');
+    }
 
-  @include mq(lg) {
-    @include responsive-tokens('lg');
+    @include mq(lg) {
+      @include responsive-tokens('lg');
+    }
   }
 }

@@ -1,3 +1,11 @@
-@use 'base';
-@use 'layout';
-@use 'components';
+@use 'sass:meta';
+
+// Порядок шарів оголошується один раз: пізніший шар має вищий пріоритет
+@layer reset, base, layout, components, utilities;
+
+// Партіали шарів підключаються у тому ж порядку
+@include meta.load-css('reset');
+@include meta.load-css('base');
+@include meta.load-css('layout');
+@include meta.load-css('components');
+@include meta.load-css('utilities');
