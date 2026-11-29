@@ -10,7 +10,7 @@
   border: 0;
 }
 
-@mixin focus-ring($color: var(--color-teal), $offset: 2px) {
+@mixin focus-ring($color: var(--color-text), $offset: 2px) {
   outline: 2px solid $color;
   outline-offset: $offset;
 }

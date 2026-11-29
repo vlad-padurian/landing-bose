@@ -1,11 +1,8 @@
-@use '../utils' as *;
-
 body {
-  padding-top: var(--header-height);
   background-color: var(--color-white);
-  font-family: var(--font-open-sans);
-  font-size: rem(14);
-  font-weight: 400;
-  line-height: rem(22);
+  font-family: var(--font-inter);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body);
   color: var(--color-text);
 }
