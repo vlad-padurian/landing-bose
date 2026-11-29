@@ -1,0 +1,27 @@
+@layer layout {
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+    column-gap: var(--grid-gutter);
+    width: 100%;
+    max-width: var(--layout-max-width);
+    margin-inline: auto;
+    padding-inline: var(--grid-margin);
+
+    // Режим налагодження: підсвічує колонки для звірки з макетом
+    &--debug {
+      --debug-gaps: calc((var(--grid-columns) - 1) * var(--grid-gutter));
+      --debug-col: calc((100% - var(--debug-gaps)) / var(--grid-columns));
+
+      background-image: repeating-linear-gradient(
+        to right,
+        rgb(255 0 0 / 10%) 0,
+        rgb(255 0 0 / 10%) var(--debug-col),
+        transparent var(--debug-col),
+        transparent calc(var(--debug-col) + var(--grid-gutter))
+      );
+      background-origin: content-box;
+      background-clip: content-box;
+    }
+  }
+}
