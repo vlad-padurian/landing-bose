@@ -65,3 +65,26 @@ $header: (
     'menu-offset': 55,
   ),
 );
+$hero: (
+  'base': (
+    'height': 568,
+    'wave-width': 48,
+    'wave-height': 58,
+    'gap': 16,
+    'bottom': 40,
+  ),
+  'md': (
+    'height': 992,
+    'wave-width': 63,
+    'wave-height': 76,
+    'gap': 40,
+    'bottom': 64,
+  ),
+  'lg': (
+    'height': 720,
+    'wave-width': 63,
+    'wave-height': 76,
+    'gap': 32,
+    'bottom': 64,
+  ),
+);

@@ -5,6 +5,7 @@
 @mixin responsive-tokens($key) {
   $grid-values: map.get($grid, $key);
   $header-values: map.get($header, $key);
+  $hero-values: map.get($hero, $key);
 
   --grid-columns: #{map.get($grid-values, 'columns')};
   --grid-gutter: #{rem(map.get($grid-values, 'gutter'))};
@@ -15,6 +16,11 @@
   --logo-width: #{rem(map.get($header-values, 'logo'))};
   --logo-offset: #{rem(map.get($header-values, 'logo-offset'))};
   --menu-offset: #{rem(map.get($header-values, 'menu-offset'))};
+  --hero-height: #{rem(map.get($hero-values, 'height'))};
+  --hero-wave-width: #{rem(map.get($hero-values, 'wave-width'))};
+  --hero-wave-height: #{rem(map.get($hero-values, 'wave-height'))};
+  --hero-gap: #{rem(map.get($hero-values, 'gap'))};
+  --hero-bottom: #{rem(map.get($hero-values, 'bottom'))};
 }
 
 @layer base {

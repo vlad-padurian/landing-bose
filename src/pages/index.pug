@@ -43,4 +43,21 @@ block content
         a.menu__phone(href='tel:+12345555555') +1 234 5555-55-55
         a.menu__call(href='tel:+12345555555') Call to order
     main
-      h1.visually-hidden Bose
+      section.hero
+        +picture(
+          'hero',
+          'Woman in headphones looking up at the sky',
+          1440,
+          1102,
+          false,
+          'hero__img',
+          '100vw',
+          [720, 1440],
+          true,
+        ).hero__picture
+        .hero__content.grid
+          +icon('wave', 63, 76).hero__wave
+          h1.hero__title
+            | The world shades.
+            br
+            | Your music shines.
