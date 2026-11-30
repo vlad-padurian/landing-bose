@@ -40,3 +40,28 @@ $grid: (
   ),
 );
 $layout-max-width: 1260px;
+
+// Шапка, іконки та меню (px) у ширинах макета: 320 / 744 / 1260
+$header: (
+  'base': (
+    'height': 72,
+    'icon': 24,
+    'logo': 122,
+    'logo-offset': 2,
+    'menu-offset': 31,
+  ),
+  'md': (
+    'height': 96,
+    'icon': 32,
+    'logo': 182,
+    'logo-offset': 4,
+    'menu-offset': 55,
+  ),
+  'lg': (
+    'height': 96,
+    'icon': 32,
+    'logo': 182,
+    'logo-offset': 4,
+    'menu-offset': 55,
+  ),
+);

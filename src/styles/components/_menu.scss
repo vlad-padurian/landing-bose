@@ -1,0 +1,68 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .menu {
+    visibility: hidden;
+    overflow-y: auto;
+    background-color: var(--color-menu-bg);
+    color: var(--color-text);
+    opacity: 0;
+    transition:
+      opacity 0.2s,
+      visibility 0.2s;
+  }
+
+  .menu:target {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .menu__list {
+    display: flex;
+    flex-direction: column;
+    gap: rem(23);
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: var(--menu-offset);
+  }
+
+  .menu__link {
+    display: block;
+    width: fit-content;
+    padding-bottom: rem(8);
+    font-size: rem(22);
+    font-weight: var(--fw-bold);
+    line-height: rem(22);
+    letter-spacing: rem(2);
+    text-transform: uppercase;
+    border-bottom: 1px solid transparent;
+  }
+
+  .menu__link:hover {
+    border-bottom-color: var(--color-text);
+  }
+
+  .menu__phone {
+    display: block;
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: rem(33);
+    font-size: rem(16);
+    font-weight: var(--fw-bold);
+    line-height: rem(27);
+  }
+
+  .menu__call {
+    display: block;
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: rem(16);
+    padding-bottom: rem(6);
+    font-size: rem(12);
+    font-weight: var(--fw-bold);
+    line-height: rem(16);
+    letter-spacing: rem(2);
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--color-text);
+  }
+}

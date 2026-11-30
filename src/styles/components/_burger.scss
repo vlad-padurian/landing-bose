@@ -1,0 +1,25 @@
+@layer components {
+  .burger {
+    display: block;
+    color: var(--color-text);
+  }
+
+  .burger__icon {
+    width: var(--icon-size);
+    height: var(--icon-size);
+  }
+
+  .burger__line {
+    transition: width 0.2s;
+  }
+
+  .burger:hover .burger__line--top,
+  .burger:focus-visible .burger__line--top {
+    width: 13px;
+  }
+
+  .burger:hover .burger__line--bottom,
+  .burger:focus-visible .burger__line--bottom {
+    width: 9px;
+  }
+}

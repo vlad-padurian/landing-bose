@@ -4,11 +4,17 @@
 // Токени, що змінюються разом з шириною макета (320 / 744 / 1260)
 @mixin responsive-tokens($key) {
   $grid-values: map.get($grid, $key);
+  $header-values: map.get($header, $key);
 
   --grid-columns: #{map.get($grid-values, 'columns')};
   --grid-gutter: #{rem(map.get($grid-values, 'gutter'))};
   --grid-margin: #{rem(map.get($grid-values, 'margin'))};
   --fs-heading: #{rem(map.get($heading-sizes, $key))};
+  --header-height: #{rem(map.get($header-values, 'height'))};
+  --icon-size: #{rem(map.get($header-values, 'icon'))};
+  --logo-width: #{rem(map.get($header-values, 'logo'))};
+  --logo-offset: #{rem(map.get($header-values, 'logo-offset'))};
+  --menu-offset: #{rem(map.get($header-values, 'menu-offset'))};
 }
 
 @layer base {

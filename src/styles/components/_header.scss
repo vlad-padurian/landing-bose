@@ -1,0 +1,72 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .header {
+    color: var(--color-text);
+  }
+
+  .header__inner {
+    align-items: center;
+    height: var(--header-height);
+  }
+
+  .header__logo {
+    grid-column: 1 / 2;
+    margin-inline-start: var(--logo-offset);
+
+    @include mq(md) {
+      grid-column: 1 / 4;
+    }
+
+    @include mq(lg) {
+      grid-column: 1 / 5;
+    }
+  }
+
+  .header__actions,
+  .header__close {
+    grid-column: 2 / 3;
+    justify-self: end;
+
+    @include mq(md) {
+      grid-column: 4 / 7;
+    }
+
+    @include mq(lg) {
+      grid-column: 9 / 13;
+    }
+  }
+
+  .header__actions {
+    display: flex;
+    gap: var(--icon-size);
+    align-items: center;
+  }
+
+  .header__icon {
+    width: var(--icon-size);
+    height: var(--icon-size);
+  }
+
+  .header__phone {
+    display: flex;
+    gap: rem(8);
+    align-items: center;
+  }
+
+  .header__phone-number {
+    display: none;
+    font-size: rem(12);
+    font-weight: var(--fw-bold);
+    line-height: rem(16);
+    letter-spacing: rem(2);
+    white-space: nowrap;
+  }
+
+  .header__phone:hover .header__phone-number,
+  .header__phone:focus-visible .header__phone-number {
+    @include mq(md) {
+      display: block;
+    }
+  }
+}

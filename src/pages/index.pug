@@ -7,11 +7,40 @@ block fonts
   include ../includes/fonts
 
 block content
-  main
-    h1 Bose
-    +icon('logo', 112, 14)
-    +icon('phone', 24, 24)
-    +icon('burger', 24, 24)
-    +icon('close', 24, 24)
-    +icon('wave', 32, 38)
-    section.grid.grid--debug(style='min-height: 200px')
+  .page
+    header.header.page__header
+      .header__inner.grid
+        a.logo.header__logo(href='#top', aria-label='Bose, home')
+          +icon('logo', 182, 22).logo__icon
+        .header__actions
+          a.header__phone(
+            href='tel:+12345555555',
+            aria-label='Call +1 234 555-55-55'
+          )
+            span.header__phone-number +1 234 555-55-55
+            +icon('phone', 32, 32).header__icon
+          a.burger(href='#menu', aria-label='Open menu')
+            +icon('burger', 32, 32).burger__icon
+    nav#menu.menu.page__menu(aria-label='Main menu')
+      .header
+        .header__inner.grid
+          a.logo.header__logo(href='#top', aria-label='Bose, home')
+            +icon('logo', 182, 22).logo__icon
+          a.header__close(href='#top', aria-label='Close menu')
+            +icon('close', 32, 32).header__icon
+      .grid
+        ul.menu__list
+          li
+            a.menu__link(href='#top') Home
+          li
+            a.menu__link(href='#recommended') Recommended
+          li
+            a.menu__link(href='#categories') Categories
+          li
+            a.menu__link(href='#how-to-buy') How to buy
+          li
+            a.menu__link(href='#contacts') Contacts
+        a.menu__phone(href='tel:+12345555555') +1 234 5555-55-55
+        a.menu__call(href='tel:+12345555555') Call to order
+    main
+      h1.visually-hidden Bose

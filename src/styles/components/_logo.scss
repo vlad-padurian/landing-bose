@@ -1,0 +1,12 @@
+@layer components {
+  .logo {
+    display: block;
+    color: var(--color-text);
+  }
+
+  .logo__icon {
+    width: var(--logo-width);
+    height: auto;
+    aspect-ratio: 1464 / 178;
+  }
+}
