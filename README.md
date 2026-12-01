@@ -106,3 +106,24 @@ src/styles/
 | ![320](docs/screenshots/pixel-perfect/overlay-320.png) | ![744](docs/screenshots/pixel-perfect/overlay-744.png) | ![1260](docs/screenshots/pixel-perfect/overlay-1260.png) |
 
 Максимальне відхилення блоків від макета: 3 px.
+
+## Quality
+
+Перевірка опублікованої сторінки https://vlad-padurian.github.io/landing-bose/
+
+### W3C Validator
+
+![W3C: 0 errors](docs/screenshots/quality/w3c.png)
+
+### PageSpeed Insights
+
+| Mobile                                                             | Desktop                                                              |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------- |
+| ![PageSpeed Mobile](docs/screenshots/quality/pagespeed-mobile.png) | ![PageSpeed Desktop](docs/screenshots/quality/pagespeed-desktop.png) |
+
+| Показник       | Mobile | Desktop |
+| -------------- | ------ | ------- |
+| Performance    | 96     | 100     |
+| Accessibility  | 96     | 96      |
+| Best Practices | 100    | 100     |
+| SEO            | 100    | 100     |
