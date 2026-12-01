@@ -29,6 +29,10 @@
     outline: none;
   }
 
+  .field:not(:placeholder-shown) {
+    color: var(--color-text);
+  }
+
   .field:user-invalid {
     border-color: var(--color-error);
   }
