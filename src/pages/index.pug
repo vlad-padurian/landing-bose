@@ -144,11 +144,7 @@ block content
         aria-labelledby='contacts-title'
       )
         h2#contacts-title.title.contacts__title Contact us
-        form.contacts__form(
-          action='mailto:hello@miami.com',
-          method='post',
-          enctype='text/plain'
-        )
+        form.contacts__form(action='#contacts')
           label.visually-hidden(for='contact-name') Name
           input#contact-name.field(
             type='text',
