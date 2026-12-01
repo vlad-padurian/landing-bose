@@ -4,6 +4,9 @@ $colors: (
   'white': #fff,
   'black': #000,
   'pressed': #111,
+  'placeholder': #7e7e83,
+  'border': #d5d7de,
+  'error': #b3261e,
   'menu-bg': #e8eff9,
   'field-bg': #f8f8fa,
   'label': #9fadc2,
@@ -124,5 +127,28 @@ $section: (
     'gap-hero': 120,
     'title-gap': 64,
     'categories-gap': 64,
+  ),
+);
+$section: (
+  'base': (
+    'gap': 96,
+    'gap-hero': 64,
+    'title-gap': 48,
+    'categories-gap': 40,
+    'banner-height': 200,
+  ),
+  'md': (
+    'gap': 120,
+    'gap-hero': 120,
+    'title-gap': 64,
+    'categories-gap': 64,
+    'banner-height': 400,
+  ),
+  'lg': (
+    'gap': 120,
+    'gap-hero': 120,
+    'title-gap': 64,
+    'categories-gap': 64,
+    'banner-height': 456,
   ),
 );

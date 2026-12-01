@@ -54,6 +54,12 @@ block content
         ],
       },
     ];
+    const benefits = [
+      'Free 2-day shipping and returns',
+      '90-day risk-free trial',
+      'World class customer service',
+      'My Bose account management',
+    ];
   .page
     header.header.page__header
       .header__inner.grid
@@ -125,3 +131,74 @@ block content
             each item in categories
               +category(item).categories__item
           a.button.categories__button(href='#categories') View all
+      section#how-to-buy.benefits.grid.page__section(
+        aria-labelledby='how-to-buy-title'
+      )
+        h2#how-to-buy-title.title.title--start.benefits__title Why buy direct from Bose
+        .benefits__body
+          ul.benefits__list
+            each text in benefits
+              li.benefits__item= text
+          p.benefits__text A great product is more than what’s in the box. It’s a promise of premium performance, world-class support, and everything you expect from a trusted brand. It’s just one of many reasons why you’ll shop with confidence on Bose.com.
+      section#contacts.contacts.grid.page__section(
+        aria-labelledby='contacts-title'
+      )
+        h2#contacts-title.title.contacts__title Contact us
+        form.contacts__form(
+          action='mailto:hello@miami.com',
+          method='post',
+          enctype='text/plain'
+        )
+          label.visually-hidden(for='contact-name') Name
+          input#contact-name.field(
+            type='text',
+            name='name',
+            placeholder='Name',
+            autocomplete='name',
+            required
+          )
+          label.visually-hidden(for='contact-email') Email
+          input#contact-email.field(
+            type='email',
+            name='email',
+            placeholder='Email',
+            autocomplete='email',
+            required
+          )
+          label.visually-hidden(for='contact-message') Message
+          textarea#contact-message.field.field--textarea(
+            name='message',
+            placeholder='Message',
+            rows='4',
+            required
+          )
+          button.button.contacts__submit(type='submit') Send
+        dl.contacts__info
+          .contacts__item
+            dt.contacts__label Phone
+            dd.contacts__value
+              a.contacts__link(href='tel:+12345555555') +1 234 5555-55-55
+          .contacts__item
+            dt.contacts__label Email
+            dd.contacts__value
+              a.contacts__link(href='mailto:hello@miami.com') hello@miami.com
+          .contacts__item
+            dt.contacts__label Address
+            dd.contacts__value
+              address.contacts__address
+                | 400 first ave.
+                br
+                | suite 700
+                br
+                | Minneapolis, MN 55401
+      .banner.page__section
+        +picture(
+          'banner',
+          'Woman looking up wearing Bose wireless earbuds',
+          1440,
+          610,
+          true,
+          'banner__img',
+          '100vw',
+          [720, 1440],
+        ).banner__picture

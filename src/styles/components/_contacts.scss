@@ -1,0 +1,72 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .contacts {
+    row-gap: rem(48);
+  }
+
+  .contacts__title {
+    grid-column: 1 / -1;
+  }
+
+  .contacts__form {
+    display: flex;
+    flex-direction: column;
+    gap: rem(16);
+    grid-column: 1 / -1;
+
+    @include mq(md) {
+      grid-column: 1 / 4;
+    }
+
+    @include mq(lg) {
+      grid-column: 1 / 6;
+    }
+  }
+
+  .contacts__submit {
+    margin-block-start: rem(16);
+  }
+
+  .contacts__info {
+    display: flex;
+    flex-direction: column;
+    gap: rem(22);
+    grid-column: 1 / -1;
+    margin: 0;
+
+    @include mq(md) {
+      grid-column: 4 / 7;
+    }
+
+    @include mq(lg) {
+      grid-column: 8 / 13;
+    }
+  }
+
+  .contacts__item {
+    display: flex;
+    flex-direction: column;
+    gap: rem(8);
+  }
+
+  .contacts__label {
+    font-size: rem(14);
+    line-height: rem(20);
+    color: var(--color-label);
+  }
+
+  .contacts__value {
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .contacts__link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .contacts__address {
+    font-style: normal;
+  }
+}

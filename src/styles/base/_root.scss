@@ -26,6 +26,7 @@
   --section-gap-hero: #{rem(map.get($section-values, 'gap-hero'))};
   --title-gap: #{rem(map.get($section-values, 'title-gap'))};
   --categories-gap: #{rem(map.get($section-values, 'categories-gap'))};
+  --banner-height: #{rem(map.get($section-values, 'banner-height'))};
 }
 
 @layer base {

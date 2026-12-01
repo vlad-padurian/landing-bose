@@ -13,7 +13,7 @@
     line-height: 1.4;
     color: var(--color-white);
     background-color: var(--color-text);
-    border: 2px solid var(--color-text);
+    border: 0;
     border-radius: rem(28);
     cursor: pointer;
   }
@@ -21,11 +21,14 @@
   .button:hover {
     color: var(--color-text);
     background-color: var(--color-white);
+    box-shadow:
+      0 0 0 2px var(--color-text),
+      inset 0 0 0 1px var(--color-text);
   }
 
   .button:active {
     color: var(--color-white);
     background-color: var(--color-pressed);
-    border-color: var(--color-pressed);
+    box-shadow: none;
   }
 }
