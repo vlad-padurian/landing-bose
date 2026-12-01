@@ -1,0 +1,50 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .categories {
+    row-gap: var(--title-gap);
+  }
+
+  .categories__title {
+    grid-column: 1 / -1;
+    justify-self: center;
+
+    @include mq(md) {
+      max-inline-size: rem(404);
+    }
+
+    @include mq(lg) {
+      max-inline-size: rem(530);
+    }
+  }
+
+  .categories__body,
+  .categories__list {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    row-gap: var(--categories-gap);
+  }
+
+  .categories__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .categories__item {
+    grid-column: 1 / -1;
+  }
+
+  .categories__button {
+    grid-column: 1 / -1;
+
+    @include mq(md) {
+      grid-column: 2 / 6;
+    }
+
+    @include mq(lg) {
+      grid-column: 5 / 9;
+    }
+  }
+}

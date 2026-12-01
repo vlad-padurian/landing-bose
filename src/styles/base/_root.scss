@@ -25,6 +25,7 @@
   --section-gap: #{rem(map.get($section-values, 'gap'))};
   --section-gap-hero: #{rem(map.get($section-values, 'gap-hero'))};
   --title-gap: #{rem(map.get($section-values, 'title-gap'))};
+  --categories-gap: #{rem(map.get($section-values, 'categories-gap'))};
 }
 
 @layer base {

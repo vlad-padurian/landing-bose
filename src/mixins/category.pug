@@ -1,0 +1,28 @@
+//- +category({ title, images: [{ id, wide, alt }] })
+//- Один ряд галереї: дві картинки по колонках сітки й підпис під ними
+mixin category(item)
+  li.category&attributes(attributes)
+    each image in item.images
+      if image.wide
+        +picture(
+          `category-${image.id}`,
+          image.alt,
+          672,
+          324,
+          true,
+          'category__img',
+          '(min-width: 1260px) 672px, (min-width: 744px) 53vw, 50vw',
+          [672, 1344],
+        ).category__picture.category__picture--wide
+      else
+        +picture(
+          `category-${image.id}`,
+          image.alt,
+          324,
+          324,
+          true,
+          'category__img',
+          '(min-width: 1260px) 324px, (min-width: 744px) 25vw, 50vw',
+          [324, 648],
+        ).category__picture
+    h3.category__title= item.title

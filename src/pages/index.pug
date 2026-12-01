@@ -31,6 +31,29 @@ block content
         alt: 'Black Bose SoundLink Color II Bluetooth speaker',
       },
     ];
+    const categories = [
+      {
+        title: 'Headphones & earbuds',
+        images: [
+          { id: 1, wide: true, alt: 'Smiling woman wearing Bose wireless earbuds on a beach' },
+          { id: 2, alt: 'Woman in Bose headphones taking a photo with a camera' },
+        ],
+      },
+      {
+        title: 'Speakers',
+        images: [
+          { id: 3, wide: true, alt: 'Person holding a light blue Bose Bluetooth speaker' },
+          { id: 4, alt: 'Blue Bose SoundLink Color speaker on a wooden table' },
+        ],
+      },
+      {
+        title: 'Audio sunglasses',
+        images: [
+          { id: 5, alt: 'Man wearing Bose audio sunglasses with blue lenses' },
+          { id: 6, wide: true, alt: 'Woman wearing black Bose audio sunglasses next to a cactus' },
+        ],
+      },
+    ];
   .page
     header.header.page__header
       .header__inner.grid
@@ -93,3 +116,12 @@ block content
           each item in products
             li.recommended__item
               +product(item)
+      section#categories.categories.grid.page__section(
+        aria-labelledby='categories-title'
+      )
+        h2#categories-title.title.categories__title Browse Bose products by category
+        .categories__body
+          ul.categories__list
+            each item in categories
+              +category(item).categories__item
+          a.button.categories__button(href='#categories') View all
