@@ -7,6 +7,30 @@ block fonts
   include ../includes/fonts
 
 block content
+  -
+    const products = [
+      {
+        id: 1,
+        name: 'Bose portable Smart speaker',
+        category: 'Smart home',
+        price: '$ 399.00',
+        alt: 'Black Bose portable smart speaker with a carrying handle',
+      },
+      {
+        id: 2,
+        name: 'SoundLink Flex Bluetooth speaker',
+        category: 'Portable bluetooth',
+        price: '$ 149.00',
+        alt: 'Black Bose SoundLink Flex portable Bluetooth speaker',
+      },
+      {
+        id: 3,
+        name: 'SoundLink Color Bluetooth speaker II',
+        category: 'Portable bluetooth',
+        price: '$ 129.00',
+        alt: 'Black Bose SoundLink Color II Bluetooth speaker',
+      },
+    ];
   .page
     header.header.page__header
       .header__inner.grid
@@ -61,3 +85,11 @@ block content
             | The world shades.
             br
             | Your music shines.
+      section#recommended.recommended.grid.page__section.page__section--after-hero(
+        aria-labelledby='recommended-title'
+      )
+        h2#recommended-title.title.recommended__title Recommended
+        ul.recommended__list
+          each item in products
+            li.recommended__item
+              +product(item)

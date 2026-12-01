@@ -14,4 +14,12 @@
     inset: 0;
     z-index: 10;
   }
+
+  .page__section {
+    margin-top: var(--section-gap);
+  }
+
+  .page__section--after-hero {
+    margin-top: var(--section-gap-hero);
+  }
 }

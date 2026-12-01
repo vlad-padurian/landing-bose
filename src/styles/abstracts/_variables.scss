@@ -88,3 +88,20 @@ $hero: (
     'bottom': 64,
   ),
 );
+$section: (
+  'base': (
+    'gap': 96,
+    'gap-hero': 64,
+    'title-gap': 48,
+  ),
+  'md': (
+    'gap': 120,
+    'gap-hero': 120,
+    'title-gap': 64,
+  ),
+  'lg': (
+    'gap': 120,
+    'gap-hero': 120,
+    'title-gap': 64,
+  ),
+);

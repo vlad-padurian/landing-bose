@@ -1,0 +1,18 @@
+//- +product({ id, name, category, price, alt })
+mixin product(item)
+  - const sizes = '(min-width: 1260px) 324px, (min-width: 744px) 55vw, calc(100vw - 40px)';
+  article.product&attributes(attributes)
+    +picture(
+      `product-${item.id}`,
+      item.alt,
+      324,
+      324,
+      true,
+      'product__img',
+      sizes,
+      [324, 648],
+    ).product__picture
+    .product__info
+      h3.product__name= item.name
+      p.product__category= item.category
+      p.product__price= item.price

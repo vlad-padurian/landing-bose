@@ -1,0 +1,33 @@
+@use '../abstracts' as *;
+
+@layer components {
+  .recommended {
+    row-gap: var(--title-gap);
+  }
+
+  .recommended__title {
+    grid-column: 1 / -1;
+  }
+
+  .recommended__list {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    row-gap: rem(40);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .recommended__item {
+    grid-column: 1 / -1;
+
+    @include mq(md) {
+      grid-column: 2 / 6;
+    }
+
+    @include mq(lg) {
+      grid-column: auto / span 4;
+    }
+  }
+}

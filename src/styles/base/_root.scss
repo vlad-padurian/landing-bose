@@ -6,6 +6,7 @@
   $grid-values: map.get($grid, $key);
   $header-values: map.get($header, $key);
   $hero-values: map.get($hero, $key);
+  $section-values: map.get($section, $key);
 
   --grid-columns: #{map.get($grid-values, 'columns')};
   --grid-gutter: #{rem(map.get($grid-values, 'gutter'))};
@@ -21,6 +22,9 @@
   --hero-wave-height: #{rem(map.get($hero-values, 'wave-height'))};
   --hero-gap: #{rem(map.get($hero-values, 'gap'))};
   --hero-bottom: #{rem(map.get($hero-values, 'bottom'))};
+  --section-gap: #{rem(map.get($section-values, 'gap'))};
+  --section-gap-hero: #{rem(map.get($section-values, 'gap-hero'))};
+  --title-gap: #{rem(map.get($section-values, 'title-gap'))};
 }
 
 @layer base {
